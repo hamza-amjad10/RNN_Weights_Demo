@@ -1,4 +1,4 @@
-# RNN Example in Keras / TensorFlow
+# RNN Example in TensorFlow
 
 This repository demonstrates a **SimpleRNN** example using Keras/TensorFlow. The model:
 
