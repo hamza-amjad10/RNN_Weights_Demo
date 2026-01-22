@@ -20,5 +20,5 @@ This repository demonstrates a **SimpleRNN** example using Keras/TensorFlow. The
 
 1. Clone this repo:
 
-git clone [<repo_url>](https://github.com/hamza-amjad10/RNN_Weights_Demo.git)
+git clone [<repo_url>]https://github.com/hamza-amjad10/RNN_Weights_Demo.git
 
